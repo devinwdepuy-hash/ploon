@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="OSA/OSA.vcxproj" Id="d2a61e81-445a-4487-a4fd-8511bd75075d" />
+</Solution>
